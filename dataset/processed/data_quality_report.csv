@@ -1,0 +1,13 @@
+Check,RowsAffected,RowsRemaining,Decision
+Raw rows loaded,12140,12140,Starting point
+Unparseable date / non-numeric quantity or price,0,12140,Dropped
+Missing CustomerID,145,11995,Dropped: transaction cannot be assigned to a customer
+Duplicate transactions (all columns),80,11915,Dropped: first occurrence kept
+Non-product stock codes,30,11885,Dropped: postage/fees/manual entries are not merchandise sales
+Invalid price (<= 0),15,11870,Dropped
+Cancelled invoice with non-negative quantity,5,11865,Dropped: inconsistent record
+Non-cancelled invoice with quantity <= 0 (negative qty),10,11855,"Dropped: stock adjustments, not customer purchases"
+Refund (cancellation) lines retained,32,11855,Kept for monetary reconciliation; excluded from Recency/Frequency
+Purchase lines retained,11823,11855,"Used for R, F and M"
+Customers with refunds but no valid purchase,0,400,Excluded from RFM (no purchase to score)
+Customers scored,400,400,Snapshot date = 2011-12-10 (last purchase date + 1 day)

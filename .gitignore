@@ -1,0 +1,23 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and credentials (never commit passwords)
+.env
+.streamlit/secrets.toml
+
+# Oracle SQL*Loader output and logs
+sql/*.bad
+sql/*.log
+*.log
+
+# Large raw dataset (download separately, see dataset/README.md)
+dataset/Online Retail.xlsx
+
+# OS metadata
+desktop.ini
+Thumbs.db
+
+# Archives
+*.zip

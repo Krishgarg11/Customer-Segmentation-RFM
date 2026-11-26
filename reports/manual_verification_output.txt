@@ -1,0 +1,25 @@
+Input: sample_online_retail.csv | customers (manual cleaning): 400 | pipeline customers: 400
+20-customer sample: 20/20 match (R, F, M and R/F/M scores)
+Bonus - all customers independently recomputed: 400/400 match
+Customer set identical: True
+Wrote reports/manual_verification_20_customers.csv
+15007 single-order 10 1 1085.52 513 PASS
+13413 single-order 5 1 523.34 512 PASS
+15574 single-order 4 1 508.97 512 PASS
+17745 single-order 17 1 204.58 521 PASS
+12263 single-order 34 1 200.09 411 PASS
+13353 has-refund 247 30 30685.96 155 PASS
+16824 has-refund 144 3 608.84 332 PASS
+14080 has-refund 229 9 6018.38 144 PASS
+15297 has-refund 16 4 2271.63 533 PASS
+17105 has-refund 72 7 5330.40 344 PASS
+12498 other 24 30 25842.39 455 PASS
+15943 other 4 21 15908.66 555 PASS
+13695 other 9 9 5694.94 544 PASS
+12328 single-order 2 1 37.47 511 PASS
+12680 other 15 19 17589.63 555 PASS
+15342 other 195 5 3369.75 234 PASS
+15177 single-order 215 1 583.65 112 PASS
+12593 single-order 276 1 798.57 112 PASS
+13813 single-order 15 1 408.60 512 PASS
+12710 other 66 4 1613.22 333 PASS

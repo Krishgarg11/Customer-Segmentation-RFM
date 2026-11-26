@@ -1,0 +1,55 @@
+== PAGE 1 KPIs
+Total Customers      : 400
+Total Revenue (net)  : 1,954,971.01
+Total Transactions   : 2776  (= SUM(Frequency) = 2776)
+Avg Customer Value   : 4,887.43
+
+== Monthly revenue (net of refunds)
+2010-12  76,155.35
+2011-01  258,590.15
+2011-02  254,143.53
+2011-03  261,914.99
+2011-04  205,810.82
+2011-05  172,717.98
+2011-06  161,644.71
+2011-07  128,433.12
+2011-08  122,990.41
+2011-09  101,254.10
+2011-10  102,757.46
+2011-11  87,199.23
+2011-12  21,359.16
+
+== Revenue by country
+United Kingdom  1,593,466.70
+France          240,329.58
+Germany         121,174.73
+
+== PAGE 2 by segment (Customers, Revenue, Cust %, Rev %, AvgR, AvgF, AvgM)
+Champions             61    901,842.29   15.25   46.13  4.44  4.74  4.74
+Loyal Customers       80    271,693.28   20.00   13.90  3.49  3.56  3.51
+Potential Loyalists   38     31,088.04    9.50    1.59  3.39  2.21  2.16
+New Customers         61     21,941.57   15.25    1.12  4.61  1.11  1.33
+At Risk               50    296,914.85   12.50   15.19  1.92  3.90  3.98
+Cannot Lose Them      28    385,166.37    7.00   19.70  1.00  4.57  4.57
+Hibernating           43     33,541.02   10.75    1.72  1.58  2.30  2.09
+Lost Customers        39     12,783.59    9.75    0.65  1.23  1.33  1.28
+
+== PAGE 3 distributions (customers per bucket)
+RecB: 0-30 d=146, 31-90 d=73, 91-180 d=60, 181-270 d=98, 271+ d=23
+FreqB: 1=87, 2-3=121, 4-6=40, 7-10=62, 11+=90
+MonB: <500=95, 500-1K=67, 1K-5K=118, 5K-10K=58, 10K+=62
+
+== Top 10 customers by Monetary
+13353   30,685.96  155  Cannot Lose Them
+15108   30,251.51  555  Champions
+12508   28,475.92  455  Champions
+14813   28,270.78  155  Cannot Lose Them
+12928   27,887.97  555  Champions
+17204   27,701.35  455  Champions
+13584   26,972.22  155  Cannot Lose Them
+12498   25,842.39  455  Champions
+17656   25,763.01  455  Champions
+13722   25,731.86  455  Champions
+
+Reconciliation with segment_summary.csv: PASS
+Monetary sum == transaction LineTotal sum: PASS

@@ -1,0 +1,35 @@
+
+            Segment  Customers   Revenue
+          Champions         61 901842.29
+    Loyal Customers         80 271693.28
+Potential Loyalists         38  31088.04
+      New Customers         61  21941.57
+            At Risk         50 296914.85
+   Cannot Lose Them         28 385166.37
+        Hibernating         43  33541.02
+     Lost Customers         39  12783.59
+test_cleaned_data_grain_is_not_invoice_count (test_mysql_phase7.MySQLPhase7Tests.test_cleaned_data_grain_is_not_invoice_count) ... ok
+test_mysql_scripts_include_independent_ntile_and_full_reconciliation (test_mysql_phase7.MySQLPhase7Tests.test_mysql_scripts_include_independent_ntile_and_full_reconciliation) ... ok
+test_mysql_sql_files_parse_into_statements (test_mysql_phase7.MySQLPhase7Tests.test_mysql_sql_files_parse_into_statements) ... ok
+test_python_reference_contains_400_customers_and_8_segments (test_mysql_phase7.MySQLPhase7Tests.test_python_reference_contains_400_customers_and_8_segments) ... ok
+test_cancelled_invoice_kept_only_as_refund (test_rfm_pipeline.CleaningTests.test_cancelled_invoice_kept_only_as_refund) ... ok
+test_duplicates_invalid_price_negative_qty_dropped (test_rfm_pipeline.CleaningTests.test_duplicates_invalid_price_negative_qty_dropped) ... ok
+test_missing_customer_ids_dropped (test_rfm_pipeline.CleaningTests.test_missing_customer_ids_dropped) ... ok
+test_customer_count_and_revenue_per_segment_reconcile (test_rfm_pipeline.EndToEndOnSampleTests.test_customer_count_and_revenue_per_segment_reconcile) ... ok
+test_no_missing_ids_or_cancelled_in_purchases (test_rfm_pipeline.EndToEndOnSampleTests.test_no_missing_ids_or_cancelled_in_purchases) ... ok
+test_one_segment_per_valid_customer_and_at_least_four_segments (test_rfm_pipeline.EndToEndOnSampleTests.test_one_segment_per_valid_customer_and_at_least_four_segments) ... ok
+test_required_sql_constructs_present (test_rfm_pipeline.OracleScriptStaticTests.test_required_sql_constructs_present) ... ok
+test_ntile_uneven_sizes_match_oracle_rule (test_rfm_pipeline.RfmTests.test_ntile_uneven_sizes_match_oracle_rule) ... ok
+test_refund_reduces_monetary_but_not_frequency_or_recency (test_rfm_pipeline.RfmTests.test_refund_reduces_monetary_but_not_frequency_or_recency) ... ok
+test_single_order_customer (test_rfm_pipeline.RfmTests.test_single_order_customer) ... ok
+test_snapshot_is_last_purchase_plus_one_day (test_rfm_pipeline.RfmTests.test_snapshot_is_last_purchase_plus_one_day) ... ok
+test_tied_scores_are_deterministic (test_rfm_pipeline.RfmTests.test_tied_scores_are_deterministic) ... ok
+test_empty_segments_stay_in_summary_with_zero (test_rfm_pipeline.SegmentTests.test_empty_segments_stay_in_summary_with_zero) ... ok
+test_every_score_combination_gets_exactly_one_segment (test_rfm_pipeline.SegmentTests.test_every_score_combination_gets_exactly_one_segment) ... ok
+test_validation_rejects_fewer_than_four_segments (test_rfm_pipeline.SegmentTests.test_validation_rejects_fewer_than_four_segments) ... ok
+test_sqlite_window_logic_matches_python_csv (test_rfm_pipeline.SqlLogicCrossCheck.test_sqlite_window_logic_matches_python_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.554s
+
+OK
